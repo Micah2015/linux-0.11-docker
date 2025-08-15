@@ -5,7 +5,7 @@
 ## 镜像下载和使用
 
 ```bash
-docker pull micah2025/linx-0.11:0.2
+docker pull micah2025/linux-0.11:0.2
 
 # 启动镜像（后台模式）， 并设置 ssh 和 xrdp 对外端口
 docker run -d --name linux-0.11 -p 20022:22 -p 3389:3389 micah2025/linux-0.11:0.2
